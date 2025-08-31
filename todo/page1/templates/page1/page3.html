@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ساخت تسک جدید</title>
+</head>
+<style>
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #e8eaed;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #333;
+    text-align: center;
+}
+
+.page {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+h1 {
+    margin-bottom: 30px;
+    color: #1a1a1a;
+}
+
+h3 {
+    text-align: left;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+input[type="text"], input[type="checkbox"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    margin-right: 10px;
+}
+
+button {
+    background-color: #496786;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin: 10px 5px;
+}
+
+button:hover {
+    background-color: #33485c;
+    box-shadow: 0 0 8px #33485c;
+}
+
+form {
+    text-align: left;
+}
+
+a button {
+    width: auto;
+}
+</style>
+<body>
+    <div class="page">
+        <h1>ساخت تسک جدید</h1>
+        <form method="post">
+            {% csrf_token %}
+            <h3>اسمه تسک</h3>
+            <input type="text" name = "name"/>
+            <h3>درباره تسک</h3>
+            <input type="text" name="info" />
+            <h3>انجام شده ؟</h3>
+            <input type="checkbox" name="vaziat"/><br>
+            <button >ثبت تسک</button>
+        </form>
+        <a href="http://127.0.0.1:8000">
+            <button>برگشت به صفحه نخست</button>
+        </a>
+        <a href="http://127.0.0.1:8000/page2/">
+            <button>دیدن تسک ها</button>
+        </a>
+    </div>
+</body>
+</html>

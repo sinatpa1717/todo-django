@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدیریت تسک‌ها</title>
+    <style>
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            background-color: #e8eaed;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1a1a1a;
+            margin-bottom: 40px;
+            font-weight: 600;
+        }
+
+        .task-item {
+            background-color: #ffffff;
+            border-left: 6px solid #496786;
+            padding: 20px 20px 20px 30px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            position: relative;
+            transition: 0.3s ease;
+        }
+
+        .task-item:hover {
+            box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+        }
+
+        .task-item p {
+            margin: 8px 0;
+        }
+
+        .status {
+            font-weight: bold;
+            color: #555;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s ease;
+            display: inline-block;
+            margin: 15px 10px 0 0;
+        }
+
+        .btn-delete {
+            background-color: #d9534f;
+            color: white;
+            position: absolute;
+            top: 20px;
+            right: 20px;
+        }
+
+        .btn-delete:hover {
+            background-color: #b52b27;
+            box-shadow: 0 0 6px #b52b27;
+        }
+
+        .btn-back, .btn-new {
+            background-color: #496786;
+            color: white;
+        }
+
+        .btn-back:hover, .btn-new:hover {
+            background-color: #33485c;
+            box-shadow: 0 0 6px #33485c;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>مدیریت تسک‌ها</h1>
+        {% for i in x %}
+        <div class="task-item">
+            <a href="{% url 'delete_task' i.id %}" class="btn btn-delete">حذف</a>
+            <p><strong>نام تسک:</strong> {{ i.name }}</p>
+            <p><strong>توضیحات:</strong> {{ i.info }}</p>
+            <p class="status">
+                وضعیت: 
+                {% if i.vaziat %}
+                انجام شده
+                {% else %}
+                    انجام نشده
+                {% endif %}
+            </p>
+        </div>
+        {% endfor %}
+
+        <a href="http://127.0.0.1:8000/" class="btn btn-back">بازگشت به صفحه نخست</a>
+        <a href="http://127.0.0.1:8000/page3/" class="btn btn-new">ساخت تسک جدید</a>
+    </div>
+</body>
+</html>

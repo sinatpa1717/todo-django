@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدیریت تسک‌ها</title>
+    <style>
+        body {
+            font-family: Tahoma, Arial, sans-serif;
+            text-align: center;
+            background-color: #e8eaed;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            margin-top: 100px;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 40px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 15px 30px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s ease;
+            color: white;
+            text-decoration: none;
+        }
+
+        .btn-new {
+            background-color: #496786;
+        }
+
+        .btn-new:hover {
+            background-color: #000000;
+            box-shadow: 0 0 10px black;
+
+        }
+
+        .btn-tasks {
+            background-color: #496786;
+        }
+
+        .btn-tasks:hover {
+            background-color: #000000;
+            box-shadow: 0 0 10px black;
+     
+        }
+
+        .btn-admin {
+            background-color: #496786;
+            color: #ffffff;
+        }
+
+        .btn-admin:hover {
+            background-color: #000000;
+            box-shadow: 0 0 10px black;
+     
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>به مدیریت تسک‌ها خوش آمدید</h1>
+        <a href="http://127.0.0.1:8000/page3/" class="btn btn-new">ایجاد تسک جدید</a>
+        <a href="http://127.0.0.1:8000/page2/" class="btn btn-tasks">رفتن به تسک‌ها</a>
+        <a href="http://127.0.0.1:8000/admin" class="btn btn-admin">رفتن به پنل ادمین</a>
+    </div>
+</body>
+</html>
