@@ -1,4 +1,4 @@
-# todo-django[README.md](https://github.com/user-attachments/files/22072933/README.md)
+# todo-django
 # مدیریت تسک‌ها با Django و هوش مصنوعی
 
 این پروژه یک سیستم مدیریت تسک است که با استفاده از **فریم‌ورک Django** برای بک‌اند پیاده‌سازی شده و بخش فرانت‌اند آن با قابلیت‌های هوش مصنوعی تقویت شده است.
